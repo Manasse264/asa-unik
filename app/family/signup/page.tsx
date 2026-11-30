@@ -144,7 +144,7 @@ export default function FamilySignupPage() {
         </div>
         <div className="text-center space-y-1">
           <p className="text-xs font-semibold tracking-widest text-indigo-700 uppercase">
-            ASA UNIK-RP NGOMA • SABBATH SCHOOL
+            ASA RP NGOMA • SABBATH SCHOOL
           </p>
           <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
             Family Management System

@@ -153,7 +153,7 @@ export default function FamilyForgotPasswordPage() {
     <main className="flex min-h-screen items-center justify-center bg-gradient-to-br from-slate-50 via-blue-50/40 to-indigo-50/50 px-4 py-12">
       <section className="w-full max-w-md space-y-6 rounded-2xl border border-slate-100 bg-white p-8 shadow-xl shadow-slate-200/50">
         <div className="space-y-2 text-center">
-          <p className="text-xs font-semibold uppercase tracking-widest text-indigo-700">ASA UNIK-RP NGOMA</p>
+          <p className="text-xs font-semibold uppercase tracking-widest text-indigo-700">ASA RP NGOMA</p>
           <h1 className="text-2xl font-bold text-slate-900">Request a password reset</h1>
           <p className="text-sm text-slate-600">Choose your family account. The Sabbath School leader must approve the request.</p>
         </div>

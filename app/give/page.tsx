@@ -11,7 +11,7 @@ export default function GivePage() {
             <p className="text-xs font-bold uppercase tracking-widest text-amber-300">Give</p>
             <h1 className="text-3xl font-black leading-tight sm:text-4xl">Support God's Work</h1>
             <p className="text-sm leading-7 text-slate-300 sm:text-base">
-              Your contributions support church ministry, evangelism, youth programs, community outreach, church development, and mission activities through ASA UNIK-RP NGOMA.
+              Your contributions support church ministry, evangelism, youth programs, community outreach, church development, and mission activities through ASA RP NGOMA.
             </p>
           </div>
         </div>
@@ -53,7 +53,7 @@ export default function GivePage() {
       <section className="container px-4 pb-12 md:px-8">
         <div className="rounded-lg border border-emerald-200 bg-emerald-50 p-5 text-emerald-900">
           <h2 className="font-black">Giving Confirmation</h2>
-          <p className="text-sm">Thank you for supporting the ministry of ASA UNIK-RP NGOMA.</p>
+          <p className="text-sm">Thank you for supporting the ministry of ASA RP NGOMA.</p>
         </div>
       </section>
     </main>
