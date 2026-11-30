@@ -20,7 +20,7 @@ export function SiteFooter() {
           <div className="flex items-center gap-3">
             <Image src="/logo.jpeg" alt="ASA RP NGOMA logo" width={48} height={48} className="h-12 w-12 rounded-full object-cover" />
             <div>
-              <p className="font-black leading-tight text-white">ASA UNIK-RP NGOMA</p>
+              <p className="font-black leading-tight text-white">ASA RP NGOMA</p>
               <p className="text-xs text-slate-400">Seventh-day Adventist Church</p>
             </div>
           </div>
