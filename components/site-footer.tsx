@@ -18,7 +18,7 @@ export function SiteFooter() {
       <div className="container grid gap-8 px-4 py-10 sm:grid-cols-2 lg:grid-cols-4 md:px-8">
         <div className="space-y-4">
           <div className="flex items-center gap-3">
-            <Image src="/logo.jpeg" alt="ASA UNIK-RP NGOMA logo" width={48} height={48} className="h-12 w-12 rounded-full object-cover" />
+            <Image src="/logo.jpeg" alt="ASA RP NGOMA logo" width={48} height={48} className="h-12 w-12 rounded-full object-cover" />
             <div>
               <p className="font-black leading-tight text-white">ASA UNIK-RP NGOMA</p>
               <p className="text-xs text-slate-400">Seventh-day Adventist Church</p>
@@ -60,7 +60,7 @@ export function SiteFooter() {
           </div>
           <div className="overflow-hidden rounded-lg border border-white/10">
             <iframe
-              title="ASA UNIK-RP NGOMA map"
+              title="ASA RP NGOMA map"
               src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15948.33783777551!2d30.54013!3d-2.15833!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x19c52224c6dd06b9%3A0x6fb837bbfae69e4a!2sRP%20IPRC%20Ngoma!5e0!3m2!1sen!2srw!4v1700000000000!5m2!1sen!2srw"
               className="h-28 w-full border-0"
               loading="lazy"
@@ -69,7 +69,7 @@ export function SiteFooter() {
         </div>
       </div>
       <div className="border-t border-white/10 px-4 py-4 text-center text-xs text-slate-500">
-        &copy; 2026 ASA UNIK-RP NGOMA. All Rights Reserved.
+        &copy; 2026 ASA RP NGOMA. All Rights Reserved.
       </div>
     </footer>
   )

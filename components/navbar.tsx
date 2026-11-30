@@ -271,8 +271,7 @@ export function Navbar() {
               />
               <div className="flex min-w-0 flex-col">
                 <span className="truncate text-base font-black tracking-tight text-slate-900 leading-none sm:text-xl">
-                  ASA UNIK-RP NGOMA
-                </span>
+                  ASA RP NGOMA</span>
                 <span className="truncate text-[10px] font-semibold text-slate-600 mt-1 sm:text-[11px]">
                   Seventh-day Adventist Church
                 </span>

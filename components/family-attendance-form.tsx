@@ -404,7 +404,7 @@ export function FamilyAttendanceForm({
             RWANDA UNION MISSION • SOUTH EAST RWANDA FIELD
           </h2>
           <h3 className="text-xs sm:text-sm font-extrabold text-indigo-700 tracking-wider uppercase">
-            ASA UNIK-RP NGOMA
+            ASA RP NGOMA
           </h3>
           <div className="pt-2">
             <span className="inline-block bg-slate-900 text-white text-xs sm:text-sm font-black px-4 py-1 tracking-widest uppercase rounded">
@@ -597,7 +597,7 @@ export function FamilyAttendanceForm({
 
         {/* Footer info from docx */}
         <div className="pt-4 border-t border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-500">
-          <p>ASA UNIK-RP NGOMA • Official Sabbath School Quarter Record Sheet</p>
+          <p>ASA RP NGOMA • Official Sabbath School Quarter Record Sheet</p>
           
         </div>
         </div>

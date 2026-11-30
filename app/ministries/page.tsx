@@ -268,7 +268,7 @@ export default function MinistriesPage() {
           {/* Section Introduction */}
           <div className="text-center max-w-3xl mx-auto">
             <p className="text-base md:text-xl text-slate-200 leading-relaxed font-medium">
-              Discover where you can grow, connect, and serve. Every ministry at ASA UNIK-RP NGOMA is dedicated to glorifying God and empowering our campus community.
+              Discover where you can grow, connect, and serve. Every ministry at ASA RP NGOMA is dedicated to glorifying God and empowering our campus community.
             </p>
           </div>
 
@@ -362,7 +362,7 @@ export default function MinistriesPage() {
               </div>
               <div>
                 <h2 className="text-2xl font-black text-white">{selectedMinistry.name}</h2>
-                <p className="text-xs text-amber-400 font-semibold mt-0.5">ASA UNIK-RP NGOMA</p>
+                <p className="text-xs text-amber-400 font-semibold mt-0.5">ASA RP NGOMA</p>
               </div>
             </div>
 

@@ -467,7 +467,7 @@ export default function SabbathSchoolDashboard() {
     doc.setFontSize(16)
     doc.setFont("helvetica", "bold")
     doc.setTextColor(255, 255, 255)
-    doc.text("ASA-UNIK Attendance Daily Report", 105, 31.5, { align: "center" })
+    doc.text("ASA RP Ngoma Attendance Daily Report", 105, 31.5, { align: "center" })
 
     doc.setFontSize(11)
     doc.setTextColor(0, 0, 0)
@@ -570,7 +570,7 @@ export default function SabbathSchoolDashboard() {
     doc.setFontSize(16)
     doc.setFont("helvetica", "bold")
     doc.setTextColor(255, 255, 255)
-    doc.text("ASA-UNIK Attendance Weekly Report", 105, 31.5, { align: "center" })
+    doc.text("ASA RP Ngoma Attendance Weekly Report", 105, 31.5, { align: "center" })
 
     doc.setFontSize(14)
     doc.setFont("helvetica", "bold")

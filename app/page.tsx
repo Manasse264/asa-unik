@@ -23,7 +23,7 @@ import {
 
 const translations = {
   en: {
-    churchName: "ASA UNIK-RP NGOMA",
+    churchName: "ASA RP NGOMA",
     sdaSub: "A Seventh-day Adventist Church",
     mottoTitle: "A Place to Worship. A Place to Belong. A Place to Grow.",
     mottoDesc: "Together in Christ, we seek to know God, grow in faith, and serve our community.",
@@ -68,7 +68,7 @@ const translations = {
     viewGallery: "View Gallery"
   },
   rw: {
-    churchName: "ASA UNIK-RP NGOMA",
+    churchName: "ASA RP NGOMA",
     sdaSub: "Itorero ry'Abadiventisti b'Umunsi wa Karindwi",
     mottoTitle: "Aho Gusengera. Aho Kuba Umuryango. Aho Gukurira.",
     mottoDesc: "Turi hamwe muli Kristo, tushaka kumenya Imana, gukura mu kwizera, no gukorera umuryango wacu.",
@@ -113,7 +113,7 @@ const translations = {
     viewGallery: "Reba Amafoto"
   },
   fr: {
-    churchName: "ASA UNIK-RP NGOMA",
+    churchName: "ASA RP NGOMA",
     sdaSub: "Église Adventiste du Septième Jour",
     mottoTitle: "Un lieu pour adorer. Un lieu pour appartenir. Un lieu pour grandir.",
     mottoDesc: "Ensemble en Christ, nous cherchons à connaître Dieu, à grandir dans la foi et à servir notre communauté.",

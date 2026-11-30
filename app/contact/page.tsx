@@ -6,7 +6,7 @@ export default function ContactPage() {
       <section className="container px-4 py-12 md:px-8">
         <div className="mb-8 max-w-3xl space-y-3">
           <p className="text-xs font-bold uppercase tracking-widest text-primary">Contact</p>
-          <h1 className="text-3xl font-black text-slate-900 sm:text-4xl">ASA UNIK-RP NGOMA</h1>
+          <h1 className="text-3xl font-black text-slate-900 sm:text-4xl">ASA RP NGOMA</h1>
           <p className="text-sm leading-7 text-slate-600 sm:text-base">Send a message, request prayer, get directions, or connect with the church through official channels.</p>
         </div>
 
@@ -50,14 +50,14 @@ export default function ContactPage() {
         </form>
         <div className="overflow-hidden rounded-lg border bg-white shadow-sm">
           <iframe
-            title="ASA UNIK-RP NGOMA location"
+            title="ASA RP NGOMA location"
             src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15948.33783777551!2d30.54013!3d-2.15833!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x19c52224c6dd06b9%3A0x6fb837bbfae69e4a!2sRP%20IPRC%20Ngoma!5e0!3m2!1sen!2srw!4v1700000000000!5m2!1sen!2srw"
             className="h-96 w-full border-0"
             loading="lazy"
           />
           <div className="p-4">
             <h2 className="font-black text-slate-900">Church Location and Directions</h2>
-            <p className="text-sm text-slate-600">Visit RP Ngoma Campus in Kibungo, Ngoma District. Use the map to get directions.</p>
+            <p className="text-sm text-slate-600">Visit RP Ngoma College in Kibungo, Ngoma District. Use the map to get directions.</p>
           </div>
         </div>
       </section>

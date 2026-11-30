@@ -53,7 +53,7 @@ export default function AboutPage() {
           {/* 1. INTRODUCTION */}
           <div className="text-center max-w-3xl mx-auto">
             <p className="text-lg md:text-2xl text-slate-200 leading-relaxed font-medium">
-              <strong className="text-amber-400">ASA UNIK-RP NGOMA</strong> (Adventist Students Association) is a vibrant Seventh-day Adventist church and fellowship based at the Rwanda Polytechnic (RP) Ngoma College in Kibungo, Eastern Province, Rwanda.
+              <strong className="text-amber-400">ASA RP NGOMA</strong> (Adventist Students Association) is a vibrant Seventh-day Adventist church and fellowship based at the Rwanda Polytechnic (RP) Ngoma College in Kibungo, Eastern Province, Rwanda.
             </p>
           </div>
 
@@ -65,13 +65,13 @@ export default function AboutPage() {
             </h2>
             <div className="space-y-4 text-slate-200 leading-relaxed">
               <p>
-                <strong>Establishment:</strong> Founded to unite Seventh-day Adventist students, faculty, and local community members, ASA UNIK-RP NGOMA began as a small Sabbath fellowship group dedicated to preserving Christian values in higher education.
+                <strong>Establishment:</strong> Founded to unite Seventh-day Adventist students, faculty, and local community members, ASA RP NGOMA began as a small Sabbath fellowship group dedicated to preserving Christian values in higher education.
               </p>
               <p>
                 <strong>Important Milestones:</strong> Over the years, our fellowship expanded into a fully organized campus church, creating active ministries in music, evangelism, youth empowerment, and community care across Ngoma District.
               </p>
               <p>
-                <strong>Development:</strong> Today, ASA UNIK-RP NGOMA serves as a spiritual home for hundreds of students, nurturing future leaders through biblical teaching, active leadership roles, and dedicated outreach projects.
+                <strong>Development:</strong> Today, ASA RP NGOMA serves as a spiritual home for hundreds of students, nurturing future leaders through biblical teaching, active leadership roles, and dedicated outreach projects.
               </p>
             </div>
           </div>
@@ -213,7 +213,7 @@ export default function AboutPage() {
 
             <div className="lg:col-span-6 h-60 rounded-xl overflow-hidden border border-white/20 shadow-lg">
               <iframe 
-                title="ASA UNIK-RP NGOMA Location"
+                title="ASA RP NGOMA Location"
                 src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15948.33783777551!2d30.54013!3d-2.15833!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x19c52224c6dd06b9%3A0x6fb837bbfae69e4a!2sRP%20IPRC%20Ngoma!5e0!3m2!1sen!2srw!4v1700000000000!5m2!1sen!2srw"
                 width="100%" 
                 height="100%" 
